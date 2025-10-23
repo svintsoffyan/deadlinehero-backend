@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "src",
+  "compilerOptions": {
+    "deleteOutDir": true
+  },
+  "projects": {
+    "gateway": {
+      "type": "application",
+      "root": "src/gateway",
+      "entryFile": "gateway/main"
+    },
+    "auth-service": {
+      "type": "application",
+      "root": "src/services/auth",
+      "entryFile": "services/auth/main"
+    },
+    "certificates-service": {
+      "type": "application",
+      "root": "src/services/users",
+      "entryFile": "services/users/main"
+    },
+    "deadlines-service": {
+      "type": "application",
+      "root": "src/services/deadlines",
+      "entryFile": "services/deadlines/main"
+    },
+    "users-service": {
+      "type": "application",
+      "root": "src/services/users",
+      "entryFile": "services/users/main"
+    }
+  }
+}
